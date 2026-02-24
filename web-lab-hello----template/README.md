@@ -1,73 +1,41 @@
-# React + TypeScript + Vite
+# Web Tasarımı ve Programlama | LAB-1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bu proje, modern web geliştirme araçlarını (Vite, React, TypeScript) tanımak ve profesyonel bir yazılım geliştirme iş akışını (Git/GitHub) deneyimlemek amacıyla oluşturulmuştur.
 
-Currently, two official plugins are available:
+## 🚀 Proje İçeriği ve Yapılan Uygulamalar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Bu laboratuvar çalışması kapsamında aşağıdaki adımlar başarıyla tamamlanmıştır:
 
-## React Compiler
+1.  **Geliştirme Ortamı:** Node.js, npm ve VS Code kurulumları yapılarak ortam hazırlandı.
+2.  **Vite Kurulumu:** React ve TypeScript tabanlı modern bir proje iskeleti oluşturuldu.
+3.  **Terminal Kullanımı:** Temel dosya ve dizin yönetimi komutları terminal üzerinden uygulandı.
+4.  **Git İş Akışı:**
+    * `git init` ile yerel depo oluşturuldu.
+    * Anlamlı commit mesajları ile versiyonlama yapıldı.
+    * `feature/personalize-ui` dalı (branch) açılarak ana koldan bağımsız bir geliştirme süreci yönetildi.
+    * Dallar birleştirilerek (merge) ana proje güncellendi.
+5.  **UI Kişiselleştirme:** `App.tsx` dosyası üzerinde kişisel bilgiler, bölüm ve hobileri içeren düzenlemeler yapıldı.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Kullanılan Teknolojiler
 
-## Expanding the ESLint configuration
+* **React:** Kullanıcı arayüzü kütüphanesi.
+* **TypeScript:** Tip güvenliği sağlayan JavaScript üst kümesi.
+* **Vite:** Hızlı geliştirme ve derleme aracı.
+* **Git & GitHub:** Sürüm kontrolü ve depo yönetimi.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 💻 Yerel Kurulum
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Projeyi kendi bilgisayarınızda çalıştırmak için:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+```bash
+# Depoyu klonlayın
+git clone [https://github.com/Nisagwn/web-lab-hello.git](https://github.com/Nisagwn/web-lab-hello.git)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+# Proje dizinine gidin
+cd web-lab-hello-template
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+# Paketleri yükleyin
+npm install
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+# Projeyi başlatın
+npm run dev
