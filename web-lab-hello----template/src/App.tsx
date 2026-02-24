@@ -1,13 +1,18 @@
- function App() {
+// src/App.tsx
+import './App.css'
 
-return (
-<div>
-<h1>Web Tasarimi ve Programlama</h1>
-<h2>LAB-1</h2>
-<p>Ad Soyad: [Kendi Adin]</p>
-<p>Ogrenci No: [Numaran]</p>
-</div>
+function App() {
+  return (
+    <div className="container">
+      <h1>Merhaba, Ben [nisa güven ]</h1>
+      <p>Yazılım Mühendisliği Bölümü Öğrencisiyim.</p>
+      
+      <section>
+        <h2>Hakkımda</h2>
+        <p>Web geliştirme dünyasına yeni adım attım. Bu proje benim ilk React + TypeScript deneyimim!</p>
+      </section>
+    </div>
+  )
+}
 
-)
- }
- export default App 
+export default App
