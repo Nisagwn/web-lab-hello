@@ -1,25 +1,32 @@
-// src/App.tsx - Güncellenmiş Hali
+// src/App.tsx - Son Hali
 import './App.css'
 
 function App() {
   return (
-    <div className="container">
-      <h1>Merhaba, Ben Nisa Güven</h1>
-      <p>Geleceğin Web Geliştiricisi | Yazılım Mühendisliği Bölümü</p>
+    <div style={{ padding: '40px', textAlign: 'center', fontFamily: 'Arial' }}>
+      <header>
+        <h1 style={{ color: '#646cff' }}>Nisa Güven - Web Portfolio</h1>
+      </header>
       
-      <section className="bio">
-        <h2>Kısa Tanıtım</h2>
-        <p>Teknolojiye olan merakım sayesinde modern web araçlarını öğreniyorum.</p>
-      </section>
+      <main>
+        <div className="card">
+          <p><strong>Bölüm:</strong> Web Tasarımı ve Programlama</p>
+          <p><strong>Hedef:</strong> Full-stack developer olmak.</p>
+        </div>
 
-      <section className="hobbies">
-        <h2>Hobilerim</h2>
-        <ul>
-          <li>Kod Yazmak (Özellikle React!)</li>
-          <li>Yeni Teknolojileri Takip Etmek</li>
-          <li>Satranç ve Yüzme</li>
-        </ul>
-      </section>
+        <section style={{ marginTop: '20px' }}>
+          <h3>İlgi Alanlarım</h3>
+          <div style={{ display: 'flex', justifyContent: 'center', gap: '10px' }}>
+            <span>#React</span>
+            <span>#TypeScript</span>
+            <span>#Vite</span>
+          </div>
+        </section>
+      </main>
+
+      <footer style={{ marginTop: '50px', fontSize: '0.8rem' }}>
+        © 2024 - Bu proje bir Web Lab uygulamasıdır.
+      </footer>
     </div>
   )
 }
