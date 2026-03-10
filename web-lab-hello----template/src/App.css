@@ -22,11 +22,34 @@
   top: 1rem;
 }
 
+/* Page layout - Mobile-First */
 #root {
-  max-width: 1280px;
+  width: 100%;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 1rem;
   text-align: center;
+}
+.page-wrapper {
+  font-family: system-ui, Arial, sans-serif;
+  width: 100%;
+}
+
+/* 640px+ Tablet */
+@media (min-width: 640px) {
+  #root {
+    padding: 1.5rem;
+  }
+}
+
+/* 1024px+ Desktop */
+@media (min-width: 1024px) {
+  #root {
+    padding: 2rem;
+  }
+  .page-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
 }
 
 /* Header & Nav - Mobile-First Flexbox */
@@ -70,6 +93,32 @@ header nav ul {
   text-decoration: none;
   font-weight: bold;
   font-size: 1.5rem;
+}
+
+main {
+  margin-top: 1rem;
+}
+main section {
+  margin-bottom: 2rem;
+}
+main section:last-of-type {
+  margin-bottom: 0;
+}
+@media (min-width: 640px) {
+  main {
+    margin-top: 1.5rem;
+  }
+  main section {
+    margin-bottom: 2.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  main {
+    margin-top: 2rem;
+  }
+  main section {
+    margin-bottom: 3rem;
+  }
 }
 
 .logo {
@@ -116,10 +165,11 @@ header nav ul {
 .form-group textarea,
 .form-group select {
   width: 100%;
-  max-width: 400px;
+  max-width: 100%;
   padding: 0.5rem;
   border: 1px solid #ccc;
   border-radius: 4px;
+  box-sizing: border-box;
 }
 .form-group textarea {
   resize: vertical;
@@ -129,12 +179,23 @@ header nav ul {
   font-size: 0.85rem;
 }
 fieldset {
-  max-width: 450px;
+  max-width: 100%;
   margin: 0 auto;
   padding: 1rem;
   border: 1px solid #646cff;
   border-radius: 8px;
   text-align: left;
+}
+@media (min-width: 640px) {
+  fieldset {
+    max-width: 500px;
+  }
+}
+@media (min-width: 1024px) {
+  fieldset {
+    max-width: 550px;
+    padding: 1.5rem;
+  }
 }
 legend {
   padding: 0 0.5rem;
@@ -157,9 +218,19 @@ legend {
 }
 .project-card img {
   width: 100%;
-  height: 180px;
+  height: 160px;
   object-fit: cover;
   flex-shrink: 0;
+}
+@media (min-width: 640px) {
+  .project-card img {
+    height: 180px;
+  }
+}
+@media (min-width: 1024px) {
+  .project-card img {
+    height: 200px;
+  }
 }
 .project-card-content {
   display: flex;
@@ -178,11 +249,47 @@ article {
   border: 1px solid rgba(100, 108, 255, 0.3);
   border-radius: 8px;
 }
+/* Hakkımda - Mobile-First (column) */
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  text-align: left;
+}
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.about-text ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .about-content {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  .about-content figure {
+    flex-shrink: 0;
+  }
+  .about-text {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
 figure {
-  margin: 1rem 0;
+  margin: 0;
 }
 figure img {
   border-radius: 8px;
+  width: 100%;
+  max-width: 200px;
+  height: auto;
 }
 figcaption {
   font-size: 0.9rem;
@@ -192,4 +299,21 @@ figcaption {
 
 .read-the-docs {
   color: #888;
+}
+
+.footer {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  font-size: 0.8rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+@media (min-width: 640px) {
+  .footer {
+    margin-top: 3rem;
+  }
+}
+@media (min-width: 1024px) {
+  .footer {
+    margin-top: 4rem;
+  }
 }
