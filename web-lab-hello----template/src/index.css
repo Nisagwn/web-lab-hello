@@ -1,3 +1,14 @@
+@import 'tailwindcss';
+@import './styles/tokens.css';
+
+@theme {
+  --color-primary: #646cff;
+  --color-secondary: #14b8a6;
+  --color-accent: #a5b4ff;
+  --color-surface: #111827;
+  --color-muted: #9ca3af;
+}
+
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
